@@ -43,4 +43,4 @@ Python · Pandas · Scikit-Learn
 
 ## Equipe
 
-João Pedro Coelho, Kaique Munhoz, Théo Seraphim e Yuri Ivanov · Ciência de Dados e IA · PUC-SP
+João Pedro Coelho, Kaique Munhoz e Théo Seraphim · Ciência de Dados e IA · PUC-SP
