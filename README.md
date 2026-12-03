@@ -1,44 +1,46 @@
-# Modelagem preditiva de mortalidade em aves
+<p align="right"><b>English</b> · <a href="README.pt-BR.md">Português</a></p>
 
-Projeto de extensão da PUC-SP (fev 2026). Modelo de Machine Learning com **dados reais de lotes de frango de corte** de uma empresa do setor avícola, para prever a mortalidade.
+# Predictive Modeling of Poultry Mortality
 
-![Prevendo a mortalidade de aves](imagens/aves-esquema.png)
+PUC-SP extension project (Feb 2026). A machine learning model built with **real data from broiler chicken flocks** of a poultry company to predict mortality.
 
-## Preparação dos dados
+![Predicting poultry mortality](imagens/aves-esquema.png)
 
-Antes do modelo veio a parte que ninguém vê:
+## Data preparation
 
-- **11 variáveis removidas por vazamento de dados.** Elas só existem depois do fim do ciclo e inflariam o resultado.
-- Tratamento de valores ausentes.
-- Transformação das variáveis categóricas.
+Before the model came the part nobody sees:
 
-## Modelos comparados
+- **11 variables removed due to data leakage.** They only exist after the end of the cycle and would inflate the results.
+- Missing value treatment.
+- Encoding of categorical variables.
 
-Ordenados pelo erro médio absoluto (MAE), quanto menor, melhor:
+## Models compared
 
-| # | Modelo | Papel |
+Ranked by mean absolute error (MAE), lower is better:
+
+| # | Model | Role |
 |---|---|---|
-| 1º | **Elastic Net (L1 + L2)** | menor erro · modelo escolhido |
-| 2º | Lasso (L1) | seleção de variáveis |
-| 3º | Ridge (L2) | regularização |
-| 4º | Regressão Linear | referência interpretável |
+| 1st | **Elastic Net (L1 + L2)** | lowest error · chosen model |
+| 2nd | Lasso (L1) | feature selection |
+| 3rd | Ridge (L2) | regularization |
+| 4th | Linear Regression | interpretable baseline |
 
-## Aprendizados
+## Key takeaways
 
-Num modelo, a preparação dos dados pesa tanto quanto o algoritmo. Ser honesto com as métricas também conta: o R² mostrou que ainda faltam variáveis, e adicioná-las é o próximo passo.
+In modeling, data preparation matters as much as the algorithm. Being honest about metrics matters too: the R² showed that variables are still missing, and adding them is the next step.
 
-## Estrutura
+## Structure
 
 ```
-notebooks/   preparação, modelagem e avaliação
-docs/        documentação do projeto
-imagens/     imagens do README
+notebooks/   data preparation, modeling and evaluation
+docs/        project documentation
+imagens/     README images
 ```
 
-## Ferramentas
+## Tools
 
 Python · Pandas · Scikit-Learn
 
-## Equipe
+## Team
 
-João Pedro Coelho, Kaique Munhoz, Théo Seraphim e Yuri Ivanov · Ciência de Dados e IA · PUC-SP
+João Pedro Coelho, Kaique Munhoz, Théo Seraphim and Yuri Ivanov · Data Science & AI · PUC-SP
